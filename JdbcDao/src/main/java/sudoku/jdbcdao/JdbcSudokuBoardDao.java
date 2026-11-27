@@ -1,8 +1,5 @@
 package sudoku.jdbcdao;
 
-import static sudokujdbc.jooq.generated.Tables.SUDOKU_BOARDS;
-import static sudokujdbc.jooq.generated.Tables.SUDOKU_FIELDS;
-
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -19,6 +16,9 @@ import sudoku.jdbcdao.exceptions.JdbcDaoTransactionException;
 import sudoku.jdbcdao.exceptions.JdbcDaoWriteException;
 import sudoku.model.models.SudokuBoard;
 import sudoku.model.solver.BacktrackingSudokuSolver;
+
+import static sudokujdbc.jooq.generated.Tables.SUDOKU_BOARDS;
+import static sudokujdbc.jooq.generated.Tables.SUDOKU_FIELDS;
 
 public class JdbcSudokuBoardDao implements Dao<SudokuBoard> {
     private final String url;

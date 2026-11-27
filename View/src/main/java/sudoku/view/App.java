@@ -18,7 +18,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        logger.info("Start Sudoku GUI");
+        logger.info("Start Sudoku GUI (Cubes Endurance)");
 
         primaryStage = stage;
 
@@ -33,7 +33,7 @@ public class App extends Application {
         Parent root = loader.load();
 
         primaryStage.setScene(new Scene(root));
-        primaryStage.setTitle("Sudoku Game");
+        primaryStage.setTitle("Sudoku Game (Compiled by Cubes)");
         primaryStage.show();
         primaryStage.getIcons().add(icon);
     }
