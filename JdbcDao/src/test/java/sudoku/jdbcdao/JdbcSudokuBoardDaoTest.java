@@ -111,4 +111,8 @@ public class JdbcSudokuBoardDaoTest {
             fail(e);
         }
     }
+
+    public void testNormalizedName() {
+
+    }
 }
