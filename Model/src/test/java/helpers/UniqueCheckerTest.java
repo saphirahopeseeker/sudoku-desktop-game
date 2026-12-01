@@ -42,4 +42,15 @@ public class UniqueCheckerTest {
 
         assertTrue(UniqueChecker.checkUnique(fields));
     }
+
+    @Test
+    void testCheckUnique_MixedFields() {
+        SudokuField[] fields = {
+                new SudokuField(7), new SudokuField(1), new SudokuField(),
+                new SudokuField(), new SudokuField(9), new SudokuField(),
+                new SudokuField(), new SudokuField(), new SudokuField(1)
+        };
+
+        assertFalse(UniqueChecker.checkUnique(fields));
+    }
 }
